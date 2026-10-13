@@ -1,0 +1,9 @@
+{
+  "name": "perfil-pessoal-ferramentas",
+  "private": true,
+  "type": "module",
+  "description": "Ferramentas para criar carrosseis do perfil pessoal (render, fotos, identidade)",
+  "dependencies": {
+    "playwright": "^1.64.0"
+  }
+}

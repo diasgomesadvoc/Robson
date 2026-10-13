@@ -1,0 +1,86 @@
+{
+  "legenda": "Operação \"Dinheiro Suado\". Não fui eu que inventei o nome.\n\nNesta semana, a FICCO/MG fez buscas numa academia em Nova Ponte, no Triângulo Mineiro. Segundo a investigação, o negócio era usado pra lavar dinheiro do tráfico, num grupo que movimentou cerca de R$ 4,5 milhões em seis meses.\n\nPor que academia? Porque é o negócio em que o cliente que paga e nunca aparece é o cliente perfeito. Mensalidade de quem não treina, suplemento vendido no balcão, personal, avaliação, tudo com preço livre e muito Pix e dinheiro vivo. Quem confere se cada matrícula tem alguém suando de verdade?\n\nNão é acusação contra academia nenhuma. É o raciocínio que a investigação usa pra olhar qualquer negócio com esse perfil.\n\nVocê conhece aquela academia sempre vazia que nunca fecha? Comenta aqui (sem citar o nome).\n\nNotícia: Estado de Minas, 08/10/2026.\n\n#lavagemdedinheiro #academia #direitopenal #empresario #crimeseconomicos",
+  "slides": [
+    {
+      "modelo": "preto",
+      "blocos": [
+        "A OPERAÇÃO SE\nCHAMOU \"DINHEIRO\nSUADO\".",
+        "E o alvo era\numa academia."
+      ],
+      "titulo_tamanho": 84
+    },
+    {
+      "modelo": "noticia",
+      "print": "print-em.png",
+      "depois": "R$ 4,5 milhões\nem 6 meses.\nNo Triângulo Mineiro.",
+      "fonte": "Estado de Minas, 08/10/2026."
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Por que academia?",
+        "Pensa comigo."
+      ],
+      "titulo_tamanho": 86
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Jeito 1:\no aluno que não existe.",
+        "R$ 120 por mês\nx 300 alunos.",
+        "Quantos treinam\nde verdade?\nNinguém conta."
+      ],
+      "titulo_tamanho": 72
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Academia é o único\nnegócio em que o\ncliente que paga e\nnunca aparece é o\n**cliente ideal**.",
+        "Até na academia honesta.\nPor isso o disfarce\né perfeito."
+      ],
+      "titulo_tamanho": 68
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Jeito 2:\no balcão.",
+        "Suplemento. Personal.\nAvaliação física.\nDay use.",
+        "Preço livre, muito Pix\ne dinheiro vivo."
+      ],
+      "titulo_tamanho": 72
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Jeito 3:\nos equipamentos.",
+        "Máquina importada\nsem documento.",
+        "Descaminho e lavagem\nno mesmo pacote."
+      ],
+      "titulo_tamanho": 72,
+      "nota": "Operação Três Corpos, PF/RS."
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "E academia não é banco.",
+        "Ninguém confere se\ncada matrícula tem\num CPF que suou\nde verdade."
+      ],
+      "titulo_tamanho": 74
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "O único lugar onde\no dinheiro entra\nsem fazer esforço\nnenhum."
+      ],
+      "titulo_tamanho": 84
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Você conhece aquela\nacademia sempre\nvazia que nunca fecha?",
+        "Comenta aqui.\n(sem citar o nome)"
+      ],
+      "titulo_tamanho": 74
+    }
+  ]
+}

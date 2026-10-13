@@ -1,0 +1,478 @@
+{
+  "legenda": "Pix não é taxado. E não, a Receita não fica olhando cada Pix que você recebe.\n\nMas ela recebe o total que passa pela sua conta todo mês e cruza com o que você declarou. O problema nunca foi o meio de pagamento. É dinheiro entrando sem explicação, principalmente quando a venda da empresa cai no CPF.\n\nRecebeu carta da malha fina? Corrigir antes da intimação sai bem mais barato que esperar a Receita bater na porta.\n\nE aí: as vendas da sua empresa caem no CPF ou no CNPJ? Seja sincero nos comentários.\n\nFontes: Receita Federal (nota de jan/2026 sobre o Pix; IN RFB 2.278/2025, e-Financeira); Lei 9.430/96, arts. 42, 44 e 61; C.B. Radar, 08/10/2026.\n\n#pix #receitafederal #malhafina #empresario #impostoderenda\n",
+  "slides": [
+    {
+      "modelo": "kid",
+      "fundo": "amarelo",
+      "titulo": "A RECEITA ESTÁ\nVENDO O SEU **PIX?**",
+      "sub": "5 mitos explicados **bem fácil**",
+      "sub_y": 400,
+      "cena": [
+        {
+          "i": "moeda",
+          "x": 180,
+          "y": 640,
+          "r": 46
+        },
+        {
+          "i": "moeda",
+          "x": 150,
+          "y": 900,
+          "r": 38
+        },
+        {
+          "i": "moeda",
+          "x": 930,
+          "y": 560,
+          "r": 40
+        },
+        {
+          "i": "celular",
+          "x": 280,
+          "y": 540,
+          "s": 1.3
+        },
+        {
+          "i": "lupa",
+          "x": 520,
+          "y": 600,
+          "s": 1.5
+        },
+        {
+          "i": "receita",
+          "x": 770,
+          "y": 870,
+          "s": 0.8
+        },
+        {
+          "i": "texto",
+          "x": 520,
+          "y": 1270,
+          "t": "arrasta pro lado",
+          "tam": 40
+        },
+        {
+          "i": "seta",
+          "de": [
+            690,
+            1257
+          ],
+          "para": [
+            800,
+            1257
+          ],
+          "w": 10
+        }
+      ]
+    },
+    {
+      "modelo": "kid",
+      "mito": "\"O Pix vai ser taxado.\"",
+      "verdade": "Pix é só o caminho do dinheiro.\nO imposto é sobre a **venda**.",
+      "cena": [
+        {
+          "i": "celular",
+          "x": 120,
+          "y": 360,
+          "s": 0.5,
+          "tela": "R$ 50"
+        },
+        {
+          "i": "nota",
+          "x": 95,
+          "y": 590,
+          "s": 0.85
+        },
+        {
+          "i": "cartao",
+          "x": 95,
+          "y": 760,
+          "s": 0.85
+        },
+        {
+          "i": "seta",
+          "de": [
+            260,
+            450
+          ],
+          "para": [
+            540,
+            620
+          ]
+        },
+        {
+          "i": "seta",
+          "de": [
+            300,
+            640
+          ],
+          "para": [
+            540,
+            660
+          ]
+        },
+        {
+          "i": "seta",
+          "de": [
+            300,
+            820
+          ],
+          "para": [
+            540,
+            700
+          ]
+        },
+        {
+          "i": "sacola",
+          "x": 580,
+          "y": 450,
+          "s": 1.25
+        },
+        {
+          "i": "etiqueta",
+          "x": 690,
+          "y": 800,
+          "t": "IMPOSTO AQUI",
+          "w": 330,
+          "tam": 34
+        }
+      ]
+    },
+    {
+      "modelo": "kid",
+      "mito": "\"A Receita vê cada\nPix que eu recebo.\"",
+      "verdade": "O banco manda só a **soma do mês**. Nem diz se foi Pix.",
+      "cena": [
+        {
+          "i": "moeda",
+          "x": 110,
+          "y": 430,
+          "r": 40
+        },
+        {
+          "i": "moeda",
+          "x": 220,
+          "y": 470,
+          "r": 40
+        },
+        {
+          "i": "moeda",
+          "x": 110,
+          "y": 560,
+          "r": 40
+        },
+        {
+          "i": "moeda",
+          "x": 220,
+          "y": 610,
+          "r": 40
+        },
+        {
+          "i": "moeda",
+          "x": 110,
+          "y": 690,
+          "r": 40
+        },
+        {
+          "i": "moeda",
+          "x": 220,
+          "y": 750,
+          "r": 40
+        },
+        {
+          "i": "seta",
+          "de": [
+            280,
+            590
+          ],
+          "para": [
+            350,
+            590
+          ]
+        },
+        {
+          "i": "caixa",
+          "x": 360,
+          "y": 490,
+          "w": 320,
+          "h": 200,
+          "t": "TOTAL",
+          "t2": "DO MÊS",
+          "tam": 56
+        },
+        {
+          "i": "seta",
+          "de": [
+            700,
+            590
+          ],
+          "para": [
+            780,
+            590
+          ]
+        },
+        {
+          "i": "receita",
+          "x": 790,
+          "y": 440,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "modelo": "kid",
+      "mito": "\"Se cair no meu CPF,\nninguém vê.\"",
+      "verdade": "O CPF também aparece. E a Receita compara com o que você **declarou**.",
+      "cena": [
+        {
+          "i": "caixa",
+          "x": 90,
+          "y": 420,
+          "w": 320,
+          "h": 150,
+          "t": "CPF",
+          "tam": 72,
+          "c": "amarelo"
+        },
+        {
+          "i": "caixa",
+          "x": 90,
+          "y": 730,
+          "w": 320,
+          "h": 150,
+          "t": "CNPJ",
+          "tam": 72,
+          "c": "ceu"
+        },
+        {
+          "i": "seta",
+          "de": [
+            430,
+            500
+          ],
+          "para": [
+            560,
+            580
+          ]
+        },
+        {
+          "i": "seta",
+          "de": [
+            430,
+            800
+          ],
+          "para": [
+            560,
+            690
+          ]
+        },
+        {
+          "i": "lupa",
+          "x": 580,
+          "y": 470,
+          "s": 1.45
+        }
+      ]
+    },
+    {
+      "modelo": "kid",
+      "mito": "\"Dinheiro sem explicação\nna conta não dá nada.\"",
+      "verdade": "Dinheiro sem explicação pode\nvirar **imposto + multa**.",
+      "cena": [
+        {
+          "i": "pilha",
+          "x": 250,
+          "y": 900,
+          "n": 5
+        },
+        {
+          "i": "pergunta",
+          "x": 250,
+          "y": 740,
+          "tam": 300
+        },
+        {
+          "i": "seta",
+          "de": [
+            420,
+            640
+          ],
+          "para": [
+            560,
+            640
+          ]
+        },
+        {
+          "i": "etiqueta",
+          "x": 590,
+          "y": 540,
+          "t": "IMPOSTO",
+          "w": 360,
+          "tam": 46,
+          "rot": -6
+        },
+        {
+          "i": "etiqueta",
+          "x": 610,
+          "y": 720,
+          "t": "+ MULTA",
+          "w": 340,
+          "tam": 46,
+          "c": "laranja",
+          "rot": 4
+        }
+      ]
+    },
+    {
+      "modelo": "kid",
+      "mito": "\"Caí na malha fina.\nJá era.\"",
+      "verdade": "Corrigindo **antes** da Receita te chamar, a multa é bem menor.",
+      "rodape": "Cartas da malha fina até 20/10 (C.B. Radar, 08/10/2026). Lei 9.430/96, arts. 44 e 61.",
+      "cena": [
+        {
+          "i": "barra",
+          "x": 210,
+          "y": 850,
+          "w": 250,
+          "h": 150,
+          "c": "verde",
+          "t": "20%",
+          "rot2": "corrigiu antes"
+        },
+        {
+          "i": "barra",
+          "x": 620,
+          "y": 850,
+          "w": 250,
+          "h": 470,
+          "c": "vermelho",
+          "t": "75%",
+          "rot2": "esperou a Receita"
+        },
+        {
+          "i": "texto",
+          "x": 335,
+          "y": 650,
+          "t": "até",
+          "tam": 44
+        },
+        {
+          "i": "texto",
+          "x": 745,
+          "y": 345,
+          "t": "a partir de",
+          "tam": 40
+        }
+      ]
+    },
+    {
+      "modelo": "kid",
+      "titulo": "O PERIGO DE **VERDADE**",
+      "sub": "Venda da empresa caindo na\nconta de casa = **confusão**.",
+      "sub_y": 860,
+      "cena": [
+        {
+          "i": "casa",
+          "x": 100,
+          "y": 300,
+          "s": 1.15
+        },
+        {
+          "i": "loja",
+          "x": 690,
+          "y": 300,
+          "s": 1.15
+        },
+        {
+          "i": "seta",
+          "de": [
+            670,
+            520
+          ],
+          "para": [
+            420,
+            520
+          ],
+          "c": "vermelho",
+          "w": 16
+        },
+        {
+          "i": "xis",
+          "x": 545,
+          "y": 440,
+          "r": 50
+        },
+        {
+          "i": "check",
+          "x": 150,
+          "y": 1160,
+          "r": 56
+        },
+        {
+          "i": "texto",
+          "x": 225,
+          "y": 1178,
+          "t": "Casa com casa. Empresa com empresa.",
+          "tam": 40,
+          "anc": "start"
+        }
+      ]
+    },
+    {
+      "modelo": "kid",
+      "fundo": "ceu",
+      "titulo": "SEJA SINCERO:",
+      "sub": "As vendas da sua\nempresa caem no...",
+      "sub_y": 250,
+      "cena": [
+        {
+          "i": "botao",
+          "x": 100,
+          "y": 500,
+          "w": 410,
+          "t": "CPF",
+          "c": "vermelho"
+        },
+        {
+          "i": "botao",
+          "x": 570,
+          "y": 500,
+          "w": 410,
+          "t": "CNPJ",
+          "c": "azul"
+        },
+        {
+          "i": "seta",
+          "de": [
+            540,
+            760
+          ],
+          "para": [
+            540,
+            960
+          ],
+          "w": 18
+        },
+        {
+          "i": "texto",
+          "x": 540,
+          "y": 1110,
+          "t": "COMENTA AQUI!",
+          "tam": 104
+        },
+        {
+          "i": "moeda",
+          "x": 140,
+          "y": 1250,
+          "r": 42
+        },
+        {
+          "i": "moeda",
+          "x": 940,
+          "y": 1250,
+          "r": 50
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "_status": "Em definicao. Modelos preto e noticia seguem as referencias (referencias/ANALISE.md). Cores dos demais modelos ainda provisorias.",
+  "handle": "@robsonrdiasadv",
+  "usuario": "robsonrdiasadv",
+  "subtitulo_perfil": "Robson Dias",
+  "verificado": false,
+  "avatar": "marca/avatar.png",
+  "cabecalho": {
+    "forte": "ROBSON DIAS",
+    "leve": "ADVOGADO"
+  },
+  "cores": {
+    "claro": "#F3F2EF",
+    "destaque": "#8A8580",
+    "medio": "#5E5A55",
+    "escuro": "#2B2A28",
+    "profundo": "#1C1B1A"
+  },
+  "texto": "#1F1E1D",
+  "texto_suave": "#5C5853",
+  "destaque_texto": "#6F6A64",
+  "destaque_claro": "#C8C3BC",
+  "papel": "#E6E3DE",
+  "granulacao": 0.12,
+  "tratamento_foto": "saturate(.9) contrast(1.03)",
+  "fontes": {
+    "titulo": "fontes/InterTight.ttf",
+    "texto": "fontes/InterTight.ttf",
+    "leve": "fontes/InterTight.ttf",
+    "serifada": "fontes/InstrumentSerif-Regular.ttf",
+    "serifada_italico": "fontes/InstrumentSerif-Italic.ttf",
+    "preto": "fontes/arialbd.ttf",
+    "x": "fontes/segoeui.ttf",
+    "x_negrito": "fontes/segoeuib.ttf",
+    "mao": "fontes/Caveat.ttf",
+    "kid": "fontes/Nunito.ttf"
+  },
+  "x": {
+    "nome": "Robson Dias | Advogado Empresarial",
+    "arroba": "@RobsonDiasAdv"
+  },
+  "selo_perfil": "arroba-fim"
+}

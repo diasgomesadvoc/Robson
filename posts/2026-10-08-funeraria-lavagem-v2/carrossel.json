@@ -1,0 +1,107 @@
+{
+  "legenda": "Quando se fala em lavagem, todo mundo pensa em boate, posto ou empresa de fachada. Pouca gente pensa em funerária. E talvez seja exatamente por isso.\n\nPrimeiro: ninguém sabe quanto custa um enterro. Caixão, flores, sala, transporte, crematório... cada item muda a conta. Com preço impossível de comparar, dá pra encaixar dinheiro de fora no meio das vendas reais. A investigação chama isso de mescla.\n\nSegundo: o plano funerário. Milhares de associados pagando parcelinha todo mês, por Pix, boleto, cartão e dinheiro na mão, por um serviço que só vai ser usado lá na frente. E muita gente desiste no caminho.\n\nNo papel está tudo certinho. Mas plano funerário não é fiscalizado como banco. Quem confere se cada parcela tem uma pessoa real por trás?\n\nIsso não é acusação contra funerária nenhuma. É o tipo de pergunta que a investigação faz pra qualquer negócio com preço livre e muito pagamento pequeno.\n\nQue outro negócio você acha que serve de esconderijo pra dinheiro? Comenta aqui.\n\n#lavagemdedinheiro #direitopenal #empresario #compliance #crimeseconomicos",
+  "slides": [
+    {
+      "modelo": "preto",
+      "blocos": [
+        "PRA ESCONDER\nDINHEIRO SUJO,\nPOUCA COISA É TÃO\nDISCRETA QUANTO\nUMA FUNERÁRIA."
+      ],
+      "titulo_tamanho": 80
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Ninguém aqui tá falando\nde declarar velório que\nnão aconteceu.",
+        "Isso deixa rastro rápido.",
+        "O esquema é mais\nsilencioso."
+      ],
+      "titulo_tamanho": 70
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Jeito 1:\nengordar a receita.",
+        "Me diz de cabeça:\nquanto custa um enterro?",
+        "Ninguém sabe.\nE é aí que mora\no problema."
+      ],
+      "titulo_tamanho": 72
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Caixão. Coroa de flores.\nSala de velório.\nTanatopraxia. Transporte.\nCrematório...",
+        "Cada item muda a conta.\nNão existe \"preço\nde tabela\"."
+      ],
+      "titulo_tamanho": 68
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Com preço que ninguém\nconsegue comparar, dá\npra encaixar dinheiro de\nfora no meio das vendas\nreais.",
+        "A investigação chama\nisso de **mescla**.",
+        "No caixa, parece só\num mês bom."
+      ],
+      "titulo_tamanho": 66
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "E a funerária é\nde verdade.",
+        "Funcionário registrado,\ncarro funerário,\nfornecedor, nota fiscal.",
+        "O disfarce é o\npróprio negócio."
+      ],
+      "titulo_tamanho": 70
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Jeito 2, mais esperto:\no plano funerário.",
+        "Milhares de associados\npagando parcelinha\ntodo mês.",
+        "Pix, boleto, cartão,\ndinheiro na mão."
+      ],
+      "titulo_tamanho": 70
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "O dinheiro entra agora.",
+        "O serviço só sai quando\nalguém morre.",
+        "E vários associados\ndesistem no meio\ndo caminho."
+      ],
+      "titulo_tamanho": 72
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "No papel, tudo certinho:\ncontrato, contabilidade,\nreserva.",
+        "Mas plano funerário\nnão é banco.",
+        "E não é fiscalizado\ncomo banco."
+      ],
+      "titulo_tamanho": 70
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Agora me responde:",
+        "quem vai checar se cada\numa daquelas mil parcelas\ntem uma pessoa de carne\ne osso por trás?"
+      ],
+      "titulo_tamanho": 70
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "E reclamação do serviço?",
+        "No Reclame Aqui, do\ndefunto, eu nunca vi."
+      ],
+      "titulo_tamanho": 78
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Que outro negócio\nvocê acha que serve\nde esconderijo pra\ndinheiro?",
+        "Comenta aqui.\n(sem citar CNPJ)"
+      ],
+      "titulo_tamanho": 76
+    }
+  ]
+}

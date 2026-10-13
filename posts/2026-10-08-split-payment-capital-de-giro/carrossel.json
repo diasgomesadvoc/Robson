@@ -1,0 +1,92 @@
+{
+  "legenda": "O split payment está na lei (LC 214/2025). Na hora em que o cliente paga, o IBS e a CBS são separados e vão direto para o governo. O dinheiro do imposto nem passa pela sua conta.\n\nPara o grande, é ajuste de sistema. Para o pequeno e o médio, que usam esse intervalo como capital de giro, é outra conversa.\n\nE no cancelamento: você devolve o valor cheio ao cliente na hora, mas o imposto retido só volta depois do estorno, com o documento fiscal certo. Se o cliente for empresa e já tiver usado o crédito, a espera pode ser maior.\n\nA Receita anunciou que a obrigatoriedade entre empresas fica para 2028. Ainda é anúncio, não norma publicada. Ou seja: dá tempo de rever preço, prazo de recebimento e regime tributário.\n\nE se o empresário não tiver esse capital de giro? Empréstimo, atraso com fornecedor, aumento de preço... Alguém vai pagar essa conta.\n\nPara você, para quem vai sobrar: empresário, funcionário ou consumidor? Comenta aqui que eu respondo.\n\nExemplos com alíquota estimada de 26,5%, só para ilustrar. Fontes: LC 214/2025 (arts. 31 a 35 e art. 47, § 13); ISTOÉ Dinheiro, 10/08/2026; anúncio da Receita Federal de 30/08/2026.\n\n#splitpayment #reformatributaria #empresario #pme #capitaldegiro",
+  "slides": [
+    {
+      "modelo": "preto",
+      "blocos": [
+        "O IMPOSTO VAI\nSAIR DO SEU CAIXA\nANTES DE ENTRAR.",
+        "Se você tem empresa\npequena ou média,\nisso é com você."
+      ]
+    },
+    {
+      "modelo": "noticia",
+      "print": "print-istoe.png",
+      "depois": "Proposta: R$ 0,39 por\noperação para os bancos.\nE o seu caixa?",
+      "fonte": "ISTOÉ Dinheiro, 10/08/2026. Ainda é proposta."
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Hoje: você vende\nem outubro e paga\no imposto em\nnovembro.",
+        "Nesse meio tempo,\no dinheiro trabalha\npara você."
+      ]
+    },
+    {
+      "modelo": "preto",
+      "titulo_tamanho": 72,
+      "blocos": [
+        "Uma loja fatura\nR$ 100 mil no mês.",
+        "Cerca de R$ 26,5 mil\nseriam IBS e CBS.",
+        "Hoje esse valor fica\nsemanas no caixa até\na guia vencer."
+      ]
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Com esse dinheiro\nela paga o fornecedor.",
+        "Paga a folha no dia 5.",
+        "Repõe o estoque."
+      ]
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Com o split payment,\no imposto é separado\nna hora do pagamento.",
+        "Os R$ 26,5 mil\nnem chegam na conta."
+      ]
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "E SE O CLIENTE\nCANCELAR A COMPRA?"
+      ]
+    },
+    {
+      "modelo": "preto",
+      "titulo_tamanho": 72,
+      "blocos": [
+        "Venda de R$ 1.000.\nVocê recebeu R$ 735.",
+        "O cliente desistiu\ne quer o dinheiro\nde volta.",
+        "Você devolve R$ 1.000.\nDo seu bolso."
+      ]
+    },
+    {
+      "modelo": "preto",
+      "titulo_tamanho": 66,
+      "blocos": [
+        "Os R$ 265 do imposto\nsó voltam depois do\nestorno, com nota de\ncancelamento emitida.",
+        "Se o cliente for empresa\ne já tiver usado o crédito,\npode demorar bem mais."
+      ]
+    },
+    {
+      "modelo": "preto",
+      "titulo_tamanho": 66,
+      "blocos": [
+        "E se o empresário\nnão tiver esse\ncapital de giro?",
+        "Vai pegar empréstimo\ne pagar juros?",
+        "Vai atrasar\no fornecedor?",
+        "Vai repassar\npara o preço?"
+      ]
+    },
+    {
+      "modelo": "preto",
+      "titulo_tamanho": 72,
+      "blocos": [
+        "No fim, a conta aperta\npara alguém.",
+        "Para quem você acha\nque vai sobrar:\nempresário, funcionário\nou consumidor?",
+        "Comenta aqui."
+      ],
+      "nota": "Exemplos com alíquota estimada de 26,5% (IBS + CBS). LC 214/2025."
+    }
+  ]
+}

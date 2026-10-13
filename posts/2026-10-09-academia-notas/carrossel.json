@@ -1,0 +1,368 @@
+{
+  "legenda": "Operação \"Dinheiro Suado\". Não fui eu que inventei o nome.\n\nNesta semana, a FICCO/MG fez buscas numa academia em Nova Ponte, no Triângulo Mineiro. Segundo a investigação, o negócio era usado pra lavar dinheiro do tráfico, num grupo que movimentou cerca de R$ 4,5 milhões em seis meses.\n\nPor que academia? Porque é o negócio em que o cliente que paga e nunca aparece é o cliente perfeito. Mensalidade de quem não treina, suplemento vendido no balcão, personal, avaliação, tudo com preço livre e muito Pix e dinheiro vivo. Quem confere se cada matrícula tem alguém suando de verdade?\n\nNão é acusação contra academia nenhuma. É o raciocínio que a investigação usa pra olhar qualquer negócio com esse perfil.\n\nVocê conhece aquela academia sempre vazia que nunca fecha? Comenta aqui (sem citar o nome).\n\nNotícia: Estado de Minas, 08/10/2026.\n\n#lavagemdedinheiro #academia #direitopenal #empresario #crimeseconomicos",
+  "slides": [
+    {
+      "modelo": "notas",
+      "data": "9 de outubro de 2026 às 08:40",
+      "itens": [
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 230,
+          "texto": "OPERAÇÃO\n\"DINHEIRO SUADO\"",
+          "tam": 110
+        },
+        {
+          "t": "sub",
+          "x": 80,
+          "y": 470,
+          "w": 760,
+          "cor": "vermelho"
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 560,
+          "texto": "E o alvo era uma ==academia==.",
+          "tam": 80
+        },
+        {
+          "t": "boneco",
+          "x": 820,
+          "y": 820,
+          "esc": 1.1
+        },
+        {
+          "t": "texto",
+          "x": 700,
+          "y": 1080,
+          "texto": "eu, treinando",
+          "tam": 46,
+          "cor": "cinza"
+        },
+        {
+          "t": "texto",
+          "x": 700,
+          "y": 1170,
+          "texto": "arrasta pro lado",
+          "tam": 52,
+          "cor": "cinza"
+        },
+        {
+          "t": "seta",
+          "de": [
+            700,
+            1260
+          ],
+          "para": [
+            990,
+            1255
+          ],
+          "cor": "cinza",
+          "espessura": 5
+        }
+      ]
+    },
+    {
+      "modelo": "notas",
+      "data": "9 de outubro de 2026 às 08:40",
+      "itens": [
+        {
+          "t": "imagem",
+          "arquivo": "print-em.png",
+          "x": 90,
+          "y": 200,
+          "w": 900,
+          "rot": -1.5
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 880,
+          "texto": "==R$ 4,5 milhões== em 6 meses.",
+          "tam": 84
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 1010,
+          "texto": "Triângulo Mineiro.\nAqui do lado.",
+          "tam": 70
+        }
+      ]
+    },
+    {
+      "modelo": "notas",
+      "data": "9 de outubro de 2026 às 08:40",
+      "itens": [
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 220,
+          "texto": "Faz a conta comigo:",
+          "tam": 90
+        },
+        {
+          "t": "sub",
+          "x": 80,
+          "y": 340,
+          "w": 640
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 420,
+          "texto": "R$ 120 por mês",
+          "tam": 90
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 540,
+          "texto": "x 300 alunos",
+          "tam": 90
+        },
+        {
+          "t": "sub",
+          "x": 80,
+          "y": 660,
+          "w": 520,
+          "cor": "preto"
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 690,
+          "texto": "= R$ 36 mil/mês",
+          "tam": 100,
+          "cor": "vermelho"
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 900,
+          "texto": "Quantos treinam de verdade?",
+          "tam": 74
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 1010,
+          "texto": "==Ninguém conta.==",
+          "tam": 90
+        }
+      ]
+    },
+    {
+      "modelo": "notas",
+      "data": "9 de outubro de 2026 às 08:40",
+      "itens": [
+        {
+          "t": "boneco",
+          "x": 250,
+          "y": 330
+        },
+        {
+          "t": "boneco",
+          "x": 540,
+          "y": 330
+        },
+        {
+          "t": "boneco",
+          "x": 830,
+          "y": 330,
+          "cor": "cinza"
+        },
+        {
+          "t": "texto",
+          "x": 170,
+          "y": 590,
+          "texto": "aluno",
+          "tam": 54
+        },
+        {
+          "t": "texto",
+          "x": 460,
+          "y": 590,
+          "texto": "aluno",
+          "tam": 54
+        },
+        {
+          "t": "texto",
+          "x": 700,
+          "y": 610,
+          "texto": "aluno que\nnão existe",
+          "tam": 54,
+          "cor": "vermelho"
+        },
+        {
+          "t": "circulo",
+          "x": 700,
+          "y": 290,
+          "w": 270,
+          "h": 300
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 820,
+          "texto": "Paga em dia. Nunca reclama.\nNunca ocupa o supino.",
+          "tam": 72
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 1020,
+          "texto": "O ==cliente perfeito==.",
+          "tam": 96
+        }
+      ]
+    },
+    {
+      "modelo": "notas",
+      "data": "9 de outubro de 2026 às 08:40",
+      "itens": [
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 230,
+          "texto": "E o balcão?",
+          "tam": 100
+        },
+        {
+          "t": "xis",
+          "x": 90,
+          "y": 420,
+          "tam": 50
+        },
+        {
+          "t": "texto",
+          "x": 180,
+          "y": 400,
+          "texto": "Suplemento",
+          "tam": 72
+        },
+        {
+          "t": "xis",
+          "x": 90,
+          "y": 540,
+          "tam": 50
+        },
+        {
+          "t": "texto",
+          "x": 180,
+          "y": 520,
+          "texto": "Personal",
+          "tam": 72
+        },
+        {
+          "t": "xis",
+          "x": 90,
+          "y": 660,
+          "tam": 50
+        },
+        {
+          "t": "texto",
+          "x": 180,
+          "y": 640,
+          "texto": "Avaliação física",
+          "tam": 72
+        },
+        {
+          "t": "xis",
+          "x": 90,
+          "y": 780,
+          "tam": 50
+        },
+        {
+          "t": "texto",
+          "x": 180,
+          "y": 760,
+          "texto": "Day use",
+          "tam": 72
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 920,
+          "texto": "Preço livre, Pix e\n==dinheiro vivo==.",
+          "tam": 86
+        }
+      ]
+    },
+    {
+      "modelo": "notas",
+      "data": "9 de outubro de 2026 às 08:40",
+      "itens": [
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 240,
+          "texto": "E academia\nnão é banco.",
+          "tam": 110
+        },
+        {
+          "t": "seta",
+          "de": [
+            560,
+            520
+          ],
+          "para": [
+            420,
+            700
+          ],
+          "curva": -0.2
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 730,
+          "texto": "Ninguém confere se cada\nmatrícula tem um CPF\nque ==suou de verdade==.",
+          "tam": 80
+        }
+      ]
+    },
+    {
+      "modelo": "notas",
+      "data": "9 de outubro de 2026 às 08:40",
+      "itens": [
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 280,
+          "texto": "\"Dinheiro suado\"",
+          "tam": 110,
+          "cor": "vermelho"
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 470,
+          "texto": "O único lugar onde o\ndinheiro entra sem fazer\nesforço nenhum.",
+          "tam": 80
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 830,
+          "texto": "Conhece aquela academia\nsempre vazia que\nnunca fecha?",
+          "tam": 76
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 1120,
+          "texto": "Comenta aqui",
+          "tam": 92,
+          "cor": "vermelho"
+        },
+        {
+          "t": "sub",
+          "x": 80,
+          "y": 1225,
+          "w": 450
+        }
+      ]
+    }
+  ]
+}

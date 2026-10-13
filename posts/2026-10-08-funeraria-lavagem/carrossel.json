@@ -1,0 +1,83 @@
+{
+  "legenda": "Por que funerária aparece tanto em história de lavagem de dinheiro?\n\nPorque é negócio real, com serviço real, e preço que ninguém sabe dizer se é justo. Ninguém pechincha velório. Dá pra misturar dinheiro sujo no faturamento de clientes de verdade (a tal mescla, ou commingling) e tudo parece venda.\n\nE tem o plano funerário: milhares de mensalidades por Pix, cartão e dinheiro, pra um serviço que só acontece lá na frente. Difícil conferir se cada pagamento é de um cliente de verdade.\n\nNão é acusação a funerária nenhuma. É o raciocínio que a investigação usa pra olhar qualquer negócio com preço livre, muito dinheiro vivo e pouca fiscalização.\n\nQual outro negócio você acha que tem esse perfil? Comenta aqui.\n\n#lavagemdedinheiro #coaf #direitopenal #empresario #compliance",
+  "slides": [
+    {
+      "modelo": "preto",
+      "blocos": [
+        "POR QUE O CRIME\nAMA UMA\nFUNERÁRIA?",
+        "(não, não é\npelo velório)"
+      ],
+      "titulo_tamanho": 86
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Funerária é negócio real.",
+        "Tem defunto, tem velório,\ntem serviço de verdade.",
+        "É exatamente isso que\na torna perfeita pra\nesconder dinheiro."
+      ],
+      "titulo_tamanho": 70
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Truque 1:\no preço elástico.",
+        "Preparação do corpo,\ncremação, flores, sala,\ntraslado...",
+        "Quanto custa?\nR$ 3 mil. R$ 10 mil.\nR$ 30 mil."
+      ],
+      "titulo_tamanho": 70
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Ninguém sabe o preço\njusto de um velório.",
+        "Ninguém pechincha no\npior dia da vida.",
+        "Ninguém pede pra\nrever a nota."
+      ],
+      "titulo_tamanho": 72
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Aí entra a mescla:",
+        "dinheiro sujo misturado\nno faturamento de\nclientes reais.",
+        "Na contabilidade,\ntudo parece venda."
+      ],
+      "titulo_tamanho": 72
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Truque 2:\no plano funerário.",
+        "Milhares de pessoas\npagando todo mês, por\nPix, cartão e dinheiro.",
+        "Pra um serviço que só\nacontece um dia."
+      ],
+      "titulo_tamanho": 70
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Quem vai conferir se\ncada mensalidade é de\num cliente de verdade?",
+        "Recebe hoje.\nEntrega daqui a 20 anos."
+      ],
+      "titulo_tamanho": 72
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Banco avisa o COAF.\nJoalheria avisa o COAF.",
+        "Funerária não está\nna lista de quem é\nobrigado a avisar."
+      ],
+      "titulo_tamanho": 74,
+      "nota": "Lei 9.613/98, art. 9º."
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Negócio com preço livre,\nmuito dinheiro vivo e\npouca fiscalização é o\nsonho de quem lava.",
+        "Qual outro negócio\ntem esse perfil?\nComenta aqui."
+      ],
+      "titulo_tamanho": 70
+    }
+  ]
+}

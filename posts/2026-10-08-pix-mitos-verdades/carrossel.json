@@ -1,0 +1,69 @@
+{
+  "legenda": "Pix não é taxado. E não, a Receita não fica olhando cada Pix que você recebe.\n\nMas ela recebe o total que passa pela sua conta todo mês e cruza com o que você declarou. O problema nunca foi o meio de pagamento. É dinheiro entrando sem explicação, principalmente quando a venda da empresa cai no CPF.\n\nRecebeu carta da malha fina? Corrigir antes da intimação sai bem mais barato que esperar a Receita bater na porta.\n\nE aí: as vendas da sua empresa caem no CPF ou no CNPJ? Seja sincero nos comentários.\n\nFontes: Receita Federal (nota de jan/2026 sobre o Pix; IN RFB 2.278/2025, e-Financeira); Lei 9.430/96, arts. 42, 44 e 61; C.B. Radar, 08/10/2026.\n\n#pix #receitafederal #malhafina #empresario #impostoderenda",
+  "slides": [
+    {
+      "modelo": "preto",
+      "blocos": [
+        "A RECEITA ESTÁ\nVENDO O SEU PIX?",
+        "5 mitos que todo\nempresário repete.\n(e alguns ainda\nacreditam)"
+      ]
+    },
+    {
+      "modelo": "preto",
+      "titulo_tamanho": 64,
+      "blocos": [
+        "~~MITO:\n\"O Pix vai\nser taxado.\"~~",
+        "VERDADE:\nNão existe imposto\nsobre Pix. O imposto é\nsobre a venda e a renda.\nPix, dinheiro ou cartão,\ntanto faz."
+      ]
+    },
+    {
+      "modelo": "preto",
+      "titulo_tamanho": 64,
+      "blocos": [
+        "~~MITO:\n\"A Receita vê cada\nPix que eu recebo.\"~~",
+        "VERDADE:\nO banco informa o\ntotal do mês de cada\nconta. Nem diz se foi\nPix, TED ou depósito."
+      ]
+    },
+    {
+      "modelo": "preto",
+      "titulo_tamanho": 64,
+      "blocos": [
+        "~~MITO:\n\"Se eu receber\nno CPF, ninguém vê.\"~~",
+        "VERDADE:\nO seu CPF também\né informado. E esse\ntotal é cruzado com\no que você declarou."
+      ]
+    },
+    {
+      "modelo": "preto",
+      "titulo_tamanho": 64,
+      "blocos": [
+        "~~MITO:\n\"Dinheiro na conta sem\nexplicação não dá nada.\"~~",
+        "VERDADE:\nPela lei, depósito sem\norigem comprovada pode\nvirar renda omitida.\n(Lei 9.430/96, art. 42)"
+      ]
+    },
+    {
+      "modelo": "noticia",
+      "print": "print-malha-fina.png",
+      "antes": "~~MITO: \"Caiu na malha,\njá era.\"~~",
+      "depois": "VERDADE: corrigindo antes\nda intimação, a multa é\naté 20%. Esperando a\nReceita, começa em 75%.",
+      "fonte": "C.B. Radar, 08/10/2026. Lei 9.430/96, arts. 44 e 61."
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "O perigo real:",
+        "Venda caindo no CPF.",
+        "Conta de casa paga\npela empresa.",
+        "Nenhuma separação."
+      ]
+    },
+    {
+      "modelo": "preto",
+      "titulo_tamanho": 72,
+      "blocos": [
+        "O Pix não é o problema.\nA falta de explicação é.",
+        "As vendas da sua\nempresa caem no\n**CPF ou no CNPJ?**",
+        "Seja sincero\nnos comentários."
+      ]
+    }
+  ]
+}

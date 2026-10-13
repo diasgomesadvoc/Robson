@@ -1,0 +1,528 @@
+{
+  "legenda": "Mercadoria sem nota não é crime automático. Mas a primeira pergunta numa fiscalização é sempre a mesma: de onde veio?\n\nSe veio de furto ou roubo, é receptação. Se é importada e entrou sem pagar imposto, é descaminho (art. 334 do Código Penal), inclusive para quem só compra pra revender. Se é nacional e você vende sem nota, vira autuação e pode virar crime tributário (Lei 8.137/90).\n\n\"Ah, mas é pouquinho.\" Até R$ 20 mil de imposto a Justiça pode deixar passar. Se você faz toda semana, não deixa.\n\nNa Black Friday o \"preço imperdível\" costuma ter custo escondido.\n\nE aí: na sua área, quem vende sem nota compete de igual com quem vende certo? Comenta aqui.\n\nNotícia: Portal de Prefeitura, 05/08/2026.\n\n#notafiscal #descaminho #blackfriday #empresario #pequenonegocio",
+  "slides": [
+    {
+      "modelo": "notas",
+      "data": "8 de outubro de 2026 às 14:30",
+      "itens": [
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 230,
+          "texto": "MERCADORIA\nSEM NOTA NA\nSUA LOJA?",
+          "tam": 100
+        },
+        {
+          "t": "circulo",
+          "x": 45,
+          "y": 330,
+          "w": 455,
+          "h": 125
+        },
+        {
+          "t": "pacote",
+          "x": 660,
+          "y": 560,
+          "esc": 1.1
+        },
+        {
+          "t": "texto",
+          "x": 560,
+          "y": 590,
+          "texto": "?",
+          "tam": 150,
+          "cor": "vermelho"
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 850,
+          "texto": "Black Friday chegando...\ne o fornecedor oferecendo\n==\"aquele preço\"==.",
+          "tam": 72
+        },
+        {
+          "t": "texto",
+          "x": 700,
+          "y": 1170,
+          "texto": "arrasta pro lado",
+          "tam": 52,
+          "cor": "cinza"
+        },
+        {
+          "t": "seta",
+          "de": [
+            700,
+            1260
+          ],
+          "para": [
+            990,
+            1255
+          ],
+          "cor": "cinza",
+          "espessura": 5
+        }
+      ]
+    },
+    {
+      "modelo": "notas",
+      "data": "8 de outubro de 2026 às 14:30",
+      "itens": [
+        {
+          "t": "imagem",
+          "arquivo": "print-prf.png",
+          "x": 90,
+          "y": 200,
+          "w": 900,
+          "rot": -1.5
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 950,
+          "texto": "Não é só no caminhão.",
+          "tam": 76
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 1060,
+          "texto": "==Na prateleira também.==",
+          "tam": 92
+        },
+        {
+          "t": "sub",
+          "x": 80,
+          "y": 1180,
+          "w": 780
+        }
+      ]
+    },
+    {
+      "modelo": "notas",
+      "data": "8 de outubro de 2026 às 14:30",
+      "itens": [
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 220,
+          "texto": "\"Sem nota\", por si só,\nnão é crime.",
+          "tam": 82
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 440,
+          "texto": "A pergunta que vão te fazer:",
+          "tam": 66
+        },
+        {
+          "t": "texto",
+          "x": 150,
+          "y": 560,
+          "texto": "DE ONDE VEIO?",
+          "tam": 116,
+          "cor": "vermelho"
+        },
+        {
+          "t": "circulo",
+          "x": 100,
+          "y": 535,
+          "w": 880,
+          "h": 180
+        },
+        {
+          "t": "seta",
+          "de": [
+            330,
+            760
+          ],
+          "para": [
+            200,
+            960
+          ]
+        },
+        {
+          "t": "seta",
+          "de": [
+            540,
+            770
+          ],
+          "para": [
+            540,
+            960
+          ]
+        },
+        {
+          "t": "seta",
+          "de": [
+            750,
+            760
+          ],
+          "para": [
+            880,
+            960
+          ]
+        },
+        {
+          "t": "texto",
+          "x": 90,
+          "y": 990,
+          "texto": "furto?",
+          "tam": 62
+        },
+        {
+          "t": "texto",
+          "x": 440,
+          "y": 990,
+          "texto": "importada?",
+          "tam": 62
+        },
+        {
+          "t": "texto",
+          "x": 770,
+          "y": 990,
+          "texto": "nacional?",
+          "tam": 62
+        }
+      ]
+    },
+    {
+      "modelo": "notas",
+      "data": "8 de outubro de 2026 às 14:30",
+      "itens": [
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 230,
+          "texto": "1. Veio de furto\nou roubo?",
+          "tam": 92
+        },
+        {
+          "t": "seta",
+          "de": [
+            220,
+            480
+          ],
+          "para": [
+            220,
+            620
+          ]
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 640,
+          "texto": "RECEPTAÇÃO",
+          "tam": 124,
+          "cor": "vermelho"
+        },
+        {
+          "t": "sub",
+          "x": 80,
+          "y": 790,
+          "w": 690
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 850,
+          "texto": "No comércio: ==3 a 8 anos==\nde reclusão.",
+          "tam": 76
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 1070,
+          "texto": "(já expliquei no post do celular)",
+          "tam": 52,
+          "cor": "cinza"
+        }
+      ]
+    },
+    {
+      "modelo": "notas",
+      "data": "8 de outubro de 2026 às 14:30",
+      "itens": [
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 210,
+          "texto": "2. É importada e entrou\nsem pagar imposto?",
+          "tam": 84
+        },
+        {
+          "t": "seta",
+          "de": [
+            220,
+            430
+          ],
+          "para": [
+            220,
+            560
+          ]
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 570,
+          "texto": "DESCAMINHO",
+          "tam": 124,
+          "cor": "vermelho"
+        },
+        {
+          "t": "sub",
+          "x": 80,
+          "y": 720,
+          "w": 690
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 770,
+          "texto": "==1 a 4 anos== de reclusão.",
+          "tam": 76
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 890,
+          "texto": "Vale pra quem compra pra\nrevender sem documento.\nAté vendendo ==em casa==.",
+          "tam": 68
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 1170,
+          "texto": "(art. 334, Código Penal)",
+          "tam": 50,
+          "cor": "cinza"
+        }
+      ]
+    },
+    {
+      "modelo": "notas",
+      "data": "8 de outubro de 2026 às 14:30",
+      "itens": [
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 230,
+          "texto": "\"Ah, mas é pouquinho...\"",
+          "tam": 96
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 440,
+          "texto": "Até ==R$ 20 mil== de imposto,\na Justiça pode deixar passar.",
+          "tam": 74
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 700,
+          "texto": "Mas se você faz ==sempre==:",
+          "tam": 80
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 830,
+          "texto": "NÃO PASSA.",
+          "tam": 150,
+          "cor": "vermelho"
+        },
+        {
+          "t": "xis",
+          "x": 800,
+          "y": 850,
+          "tam": 130
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 1150,
+          "texto": "(STJ, Temas 157 e 1.218)",
+          "tam": 50,
+          "cor": "cinza"
+        }
+      ]
+    },
+    {
+      "modelo": "notas",
+      "data": "8 de outubro de 2026 às 14:30",
+      "itens": [
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 210,
+          "texto": "3. É nacional, mas você\nvende sem nota?",
+          "tam": 84
+        },
+        {
+          "t": "seta",
+          "de": [
+            220,
+            430
+          ],
+          "para": [
+            220,
+            560
+          ]
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 570,
+          "texto": "AUTUAÇÃO DO FISCO",
+          "tam": 100,
+          "cor": "vermelho"
+        },
+        {
+          "t": "sub",
+          "x": 80,
+          "y": 700,
+          "w": 780
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 770,
+          "texto": "e, se sumir imposto,\n==crime tributário==:\n2 a 5 anos.",
+          "tam": 76
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 1130,
+          "texto": "(Lei 8.137/90, art. 1º)",
+          "tam": 50,
+          "cor": "cinza"
+        }
+      ]
+    },
+    {
+      "modelo": "notas",
+      "data": "8 de outubro de 2026 às 14:30",
+      "itens": [
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 220,
+          "texto": "Antes de comprar:",
+          "tam": 100
+        },
+        {
+          "t": "sub",
+          "x": 80,
+          "y": 350,
+          "w": 600
+        },
+        {
+          "t": "check",
+          "x": 90,
+          "y": 430,
+          "tam": 62
+        },
+        {
+          "t": "texto",
+          "x": 190,
+          "y": 410,
+          "texto": "Fornecedor com CNPJ",
+          "tam": 70
+        },
+        {
+          "t": "check",
+          "x": 90,
+          "y": 580,
+          "tam": 62
+        },
+        {
+          "t": "texto",
+          "x": 190,
+          "y": 560,
+          "texto": "Nota fiscal de entrada",
+          "tam": 70
+        },
+        {
+          "t": "check",
+          "x": 90,
+          "y": 730,
+          "tam": 62
+        },
+        {
+          "t": "texto",
+          "x": 190,
+          "y": 710,
+          "texto": "Importado com documento\nde importação",
+          "tam": 70
+        },
+        {
+          "t": "check",
+          "x": 90,
+          "y": 960,
+          "tam": 62
+        },
+        {
+          "t": "texto",
+          "x": 190,
+          "y": 940,
+          "texto": "Preço bom demais?\n==Desconfie.==",
+          "tam": 70
+        },
+        {
+          "t": "pacote",
+          "x": 760,
+          "y": 1080,
+          "esc": 0.75
+        }
+      ]
+    },
+    {
+      "modelo": "notas",
+      "data": "8 de outubro de 2026 às 14:30",
+      "itens": [
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 260,
+          "texto": "Preço bom demais\ntem ==custo escondido==.",
+          "tam": 100
+        },
+        {
+          "t": "seta",
+          "de": [
+            600,
+            560
+          ],
+          "para": [
+            440,
+            740
+          ],
+          "curva": -0.2
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 770,
+          "texto": "Na sua área, quem vende\nsem nota compete de igual\ncom quem vende certo?",
+          "tam": 74
+        },
+        {
+          "t": "texto",
+          "x": 80,
+          "y": 1110,
+          "texto": "Comenta aqui",
+          "tam": 92,
+          "cor": "vermelho"
+        },
+        {
+          "t": "sub",
+          "x": 80,
+          "y": 1215,
+          "w": 450
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "legenda": "O split payment costuma ser apresentado como uma mudança de sistema. Para muitas empresas, ele é uma mudança de caixa.\n\nPelo modelo da reforma tributária, o IBS e a CBS passam a ser separados no momento do pagamento, pelo banco, Pix ou maquininha, e enviados direto ao governo. A empresa recebe só o valor líquido.\n\nHoje, o tributo sobre a venda costuma ser pago no mês seguinte. Esse intervalo, que muita empresa usa para comprar mercadoria, pagar a folha e o próprio imposto, tende a diminuir.\n\nO cronograma ainda está em ajuste: 2026 é ano de testes, a implantação deve ser gradual a partir de 2027 e a obrigatoriedade entre empresas está prevista para 2028. Quem continua no Simples Nacional tradicional, pagando pelo DAS, em regra fica fora da retenção.\n\nO tema voltou ao debate eleitoral, com propostas de rever o mecanismo, mas qualquer mudança depende de aprovação do Congresso.\n\nAntes de decidir regime, preço ou prazo com fornecedores, vale entender como o seu caixa reage a essa mudança.",
+  "slides": [
+    {
+      "modelo": "capa",
+      "foto": {
+        "descricao": "capa vertical: pagamento com cartao e maquininha"
+      },
+      "etiqueta": "Split payment na reforma tributária",
+      "linhas": [
+        "O imposto",
+        "sai *na hora*",
+        "*do pagamento.*"
+      ],
+      "subtitulo": "Entenda por que isso pesa no **caixa**\nde pequenas e médias empresas."
+    },
+    {
+      "modelo": "editorial",
+      "fundo": "claro",
+      "titulo": "O que é o\nsplit payment",
+      "faixa": "Quando o cliente paga, o sistema de pagamento **separa o IBS e a CBS** e envia direto ao governo.",
+      "grafico": {
+        "tipo": "divisao",
+        "origem": {
+          "rotulo": "Cliente",
+          "texto": "paga a compra"
+        },
+        "meio": {
+          "rotulo": "Sistema de pagamento",
+          "texto": "banco, Pix ou maquininha"
+        },
+        "saidas": [
+          {
+            "rotulo": "Governo",
+            "texto": "IBS e CBS"
+          },
+          {
+            "rotulo": "Empresa",
+            "texto": "valor líquido"
+          }
+        ]
+      },
+      "final": {
+        "texto": "A empresa recebe **só o valor líquido.**",
+        "cor": "escuro"
+      }
+    },
+    {
+      "modelo": "editorial",
+      "fundo": "medio",
+      "titulo": "O que muda\nno caixa",
+      "grafico": {
+        "tipo": "linha_do_tempo",
+        "trilhas": [
+          {
+            "rotulo": "Hoje",
+            "marcos": [
+              {
+                "pos": 0,
+                "texto": "Venda",
+                "sub": "no mês"
+              },
+              {
+                "pos": 1,
+                "texto": "Tributo pago",
+                "sub": "no mês seguinte"
+              }
+            ],
+            "intervalo": {
+              "de": 0,
+              "ate": 1,
+              "texto": "o respiro do caixa"
+            }
+          },
+          {
+            "rotulo": "Com split payment",
+            "marcos": [
+              {
+                "pos": 0,
+                "texto": "Pagamento recebido e imposto retido",
+                "sub": "no mesmo momento",
+                "destaque": true
+              }
+            ],
+            "nota": "sem intervalo"
+          }
+        ]
+      },
+      "final": "O tributo deixa de sair no mês seguinte e passa\na sair **na hora do recebimento.**"
+    },
+    {
+      "modelo": "tweet",
+      "fundo": "claro",
+      "titulo": "Esse respiro costuma sustentar:",
+      "lista": [
+        "Compra de mercadoria;",
+        "Folha de pagamento;",
+        "O próprio imposto, pago com as vendas do mês."
+      ],
+      "fecho": "Sem ele, o capital de giro precisa sair de outro lugar.",
+      "foto": {
+        "descricao": "maos usando o celular"
+      }
+    },
+    {
+      "modelo": "editorial",
+      "fundo": "escuro",
+      "titulo": "Nem todo empresário\né empresa grande",
+      "grafico": {
+        "tipo": "numero",
+        "rotulo": "Renda média mensal",
+        "prefixo": "R$",
+        "valor": "5.741",
+        "legenda": "do pequeno empresário formalizado",
+        "fonte": "Fonte: Sebrae, 2024"
+      },
+      "final": "Para quem vive do caixa do mês,\nantecipar o imposto **pesa mais.**"
+    },
+    {
+      "modelo": "editorial",
+      "fundo": "claro",
+      "titulo": "Quem e quando",
+      "faixa": "Atinge quem recolhe **IBS e CBS pelo regime regular**, inclusive quem sair do DAS no Simples.",
+      "grafico": {
+        "tipo": "etapas",
+        "itens": [
+          {
+            "titulo": "2026",
+            "texto": "testes"
+          },
+          {
+            "titulo": "2027",
+            "texto": "implantação gradual e opcional"
+          },
+          {
+            "titulo": "2028",
+            "texto": "obrigatório entre empresas (previsão)"
+          }
+        ],
+        "destaque": 2
+      },
+      "final": "Quem fica no Simples tradicional, em regra,\ncontinua na guia única."
+    },
+    {
+      "modelo": "marca",
+      "fundo": "destaque",
+      "realce": false,
+      "estilo_titulo": "forte",
+      "titulo": "Sem esse respiro, o custo tende a ir para o **preço final.**",
+      "texto": "Seu caixa está preparado para pagar\no imposto na hora do recebimento?",
+      "foto": {
+        "descricao": "sua foto (recorte sem fundo) ou foto de bastidor"
+      }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "legenda": "6 da manhã, a polícia bateu na sua porta. O que você faz nos primeiros minutos pode definir toda a investigação.\n\n1. Peça pra ver o mandado e confira nome, endereço e o que está autorizado.\n2. Busca e apreensão não é interrogatório. Você não é obrigado a falar nada, nem a passar a senha do celular.\n3. Não tenha conversa informal com os agentes. Tudo o que você fala ali pode ser usado contra você.\n4. Não apague mensagem, não ligue pro sócio, não combine versão, não some com documento. Atrapalhar a investigação pode levar a uma prisão preventiva.\n5. Ligue pro seu advogado, de preferência assim que os agentes chegarem. E se for levado pra depor, não fale sem ele.\n\nSalva esse post e manda pra aquele amigo que acha que isso nunca vai acontecer com ele.\n\n#buscaeapreensao #policiafederal #direitopenal #empresario #advogadocriminalista",
+  "slides": [
+    {
+      "modelo": "preto",
+      "blocos": [
+        "ACORDOU ÀS 6H\nCOM A PF\nNA PORTA?",
+        "Calma. Os primeiros\nminutos definem toda\na investigação."
+      ],
+      "titulo_tamanho": 86
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "1. Peça pra ver\no mandado.",
+        "Confira o nome,\no endereço e o que\nestá autorizado."
+      ],
+      "titulo_tamanho": 80
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "2. Busca e apreensão\nnão é interrogatório.",
+        "Você não é obrigado\na falar nada.\nNem a senha do celular.",
+        "**Bico fechado.**"
+      ],
+      "titulo_tamanho": 72
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "3. Nada de papo\ninformal com\nos agentes.",
+        "Aquele \"só entre nós\"\nnão existe.",
+        "Tudo o que você fala\nali pode ser usado\ncontra você."
+      ],
+      "titulo_tamanho": 72
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "4. Não apague\nmensagem.",
+        "Não ligue pro sócio.\nNão combine versão.\nNão suma com documento."
+      ],
+      "titulo_tamanho": 76
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Nessa fase, atrapalhar\na investigação é o\ncaminho mais curto pra\numa **prisão preventiva**."
+      ],
+      "titulo_tamanho": 78
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "5. Ligue pro seu\nadvogado.",
+        "De preferência, assim\nque os agentes chegarem.",
+        "Se te levarem pra depor,\nnão fale sem ele."
+      ],
+      "titulo_tamanho": 74
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "O que você fala e faz\nnessa hora pode te\najudar...",
+        "...ou afundar a\nsua defesa.",
+        "Todo cuidado é pouco."
+      ],
+      "titulo_tamanho": 76
+    },
+    {
+      "modelo": "preto",
+      "blocos": [
+        "Salva esse post.",
+        "E manda pra aquele\namigo que acha que\nisso nunca vai\nacontecer com ele."
+      ],
+      "titulo_tamanho": 80
+    }
+  ]
+}

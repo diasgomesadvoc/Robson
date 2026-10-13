@@ -1,0 +1,14 @@
+# dependências (reinstalar com: cd ferramentas && npm install)
+node_modules/
+
+# vídeos de outros criadores (direito autoral)
+referencias/videos/
+
+# fontes da Microsoft (não podem ser redistribuídas)
+identidade/fontes/arialbd.ttf
+identidade/fontes/segoeui.ttf
+identidade/fontes/segoeuib.ttf
+
+# temporários do gerador
+_render.html
+_montagem.html

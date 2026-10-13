@@ -1,0 +1,9 @@
+Coloque aqui os posts do seu perfil pessoal que mais deram resultado.
+
+- Uma pasta por post (carrossel), com as imagens na ordem dos slides.
+- Se tiver, um arquivo .txt na pasta com a legenda e os números do post (alcance, salvamentos,
+  compartilhamentos, comentários, seguidores ganhos).
+- Na primeira conversa do projeto, o Claude analisa estes posts e define a identidade visual e a
+  voz do perfil pessoal (cores, fontes, modelos de slide, tom).
+
+Fotos suas (inclusive recortes sem fundo) vão em ..\fotos\pessoais.

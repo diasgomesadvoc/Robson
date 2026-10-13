@@ -1,0 +1,57 @@
+{
+  "legenda": "O split payment está na lei (LC 214/2025). Na hora em que o cliente paga, o IBS e a CBS são separados e vão direto para o governo. O dinheiro do imposto nem passa pela sua conta.\n\nPara o grande, é ajuste de sistema. Para o pequeno e o médio, que usam esse intervalo como capital de giro, é outra conversa.\n\nE no cancelamento: você devolve o valor cheio ao cliente na hora, mas o imposto retido só volta depois do estorno, com o documento fiscal certo. Se o cliente for empresa e já tiver usado o crédito, a espera pode ser maior.\n\nA Receita anunciou que a obrigatoriedade entre empresas fica para 2028. Ainda é anúncio, não norma publicada. Ou seja: dá tempo de rever preço, prazo de recebimento e regime tributário.\n\nE se o empresário não tiver esse capital de giro? Empréstimo, atraso com fornecedor, aumento de preço... Alguém vai pagar essa conta.\n\nPara você, para quem vai sobrar: empresário, funcionário ou consumidor? Comenta aqui que eu respondo.\n\nExemplos com alíquota estimada de 26,5%, só para ilustrar. Fontes: LC 214/2025 (arts. 31 a 35 e art. 47, § 13); ISTOÉ Dinheiro, 10/08/2026; anúncio da Receita Federal de 30/08/2026.\n\n#splitpayment #reformatributaria #empresario #pme #capitaldegiro\n",
+  "slides": [
+    {
+      "modelo": "x",
+      "blocos": [
+        "O imposto vai sair do seu caixa antes de entrar.",
+        "Se você tem empresa pequena ou média, isso é com você."
+      ],
+      "data": "09:12 · 08/10/2026"
+    },
+    {
+      "modelo": "x",
+      "blocos": [
+        "Governo propõe pagar R$ 0,39 por operação para os bancos fazerem o split payment.",
+        "E o seu caixa, quem paga?"
+      ],
+      "data": "09:14 · 08/10/2026",
+      "imagem": "print-istoe.png"
+    },
+    {
+      "modelo": "x",
+      "blocos": [
+        "Hoje: você vende em outubro e paga o imposto em novembro.",
+        "Uma loja que fatura R$ 100 mil tem cerca de R$ 26,5 mil de IBS e CBS parados no caixa até a guia vencer.",
+        "É com esse dinheiro que ela paga fornecedor, folha e estoque."
+      ],
+      "data": "09:17 · 08/10/2026"
+    },
+    {
+      "modelo": "x",
+      "blocos": [
+        "Com o split payment, o imposto é separado na hora do pagamento.",
+        "Os R$ 26,5 mil nem chegam na conta."
+      ],
+      "data": "09:19 · 08/10/2026"
+    },
+    {
+      "modelo": "x",
+      "blocos": [
+        "E se o cliente cancelar a compra?",
+        "Venda de R$ 1.000. Você recebeu R$ 735. Ele quer o dinheiro de volta: você devolve R$ 1.000, do seu bolso.",
+        "Os R$ 265 do imposto só voltam depois do estorno, com nota de cancelamento. Se o cliente for empresa e já tiver usado o crédito, pode demorar bem mais."
+      ],
+      "data": "09:23 · 08/10/2026"
+    },
+    {
+      "modelo": "x",
+      "blocos": [
+        "E se o empresário não tiver esse capital de giro?",
+        "Empréstimo com juros? Atraso com fornecedor? Repasse no preço?",
+        "No fim, a conta aperta para alguém. Para quem vai sobrar: empresário, funcionário ou consumidor?"
+      ],
+      "data": "09:26 · 08/10/2026"
+    }
+  ]
+}
